@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+class Solution {
+public:
+    string trafficSignal(int timer) {
+        if(timer == 0) return "Green";
+        if(timer == 30) return "Orange";
+        if(timer > 30 && timer <= 90) return "Red";
+        return "Invalid";
+    }
+};
+
+int main() {
+    int timer;
+    cin >> timer;
+
+    Solution obj;
+    cout << obj.trafficSignal(timer) << endl;
+
+    return 0;
+}
